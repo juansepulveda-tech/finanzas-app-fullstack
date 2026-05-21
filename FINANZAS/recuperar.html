@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recuperar contraseña</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+
+  <body class="auth-body">
+    <div class="auth-card">
+      <!-- LOGO -->
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/2331/2331942.png"
+        class="logo"
+      />
+
+      <h2>Recuperar contraseña</h2>
+
+      <!-- CORREO -->
+      <input
+        type="email"
+        id="correoRecuperar"
+        placeholder="Ingresa tu correo"
+      />
+
+      <!-- BOTÓN ENVIAR -->
+      <button onclick="enviarCodigo()">Enviar código</button>
+
+      <!-- CÓDIGO -->
+      <input type="text" id="codigoIngresado" placeholder="Ingresa el código" />
+
+      <!-- VERIFICAR -->
+      <button onclick="verificarCodigo()">Verificar código</button>
+
+      <!-- VOLVER -->
+      <p class="link">
+        <a href="login.html">Volver al login</a>
+      </p>
+    </div>
+
+    <script src="assets/js/auth.js"></script>
+  </body>
+</html>

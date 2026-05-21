@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finanzas</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <div class="header">
+        <h2>💰 Finanzas</h2>
+        <p>Controla tus ingresos y gastos fácilmente</p>
+      </div>
+
+      <div class="content">
+        <div class="grid">
+          <!-- IZQUIERDA -->
+          <div class="left">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/2331/2331942.png"
+              class="img"
+            />
+          </div>
+
+          <!-- DERECHA -->
+          <div class="right">
+            <input type="number" id="monto" placeholder="Monto" />
+
+            <div class="row">
+              <select id="tipo">
+                <option value="ingreso">Ingreso</option>
+                <option value="gasto">Gasto</option>
+              </select>
+
+              <select id="categoria">
+                <option>Comida</option>
+                <option>Transporte</option>
+                <option>Sueldo</option>
+                <option>Servicios</option>
+                <option>Otros</option>
+              </select>
+            </div>
+
+            <button onclick="agregar()">+ Agregar</button>
+
+            <div class="balance">
+              <h3>Balance</h3>
+              <h2>$<span id="balance">0</span></h2>
+            </div>
+          </div>
+        </div>
+
+        <ul id="lista"></ul>
+
+        <button onclick="window.location.href = 'graficos.html'">
+          📊 Ver gráficos
+        </button>
+        <button onclick="logout()">Salir</button>
+      </div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

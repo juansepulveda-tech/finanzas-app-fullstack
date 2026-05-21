@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="auth-body">
+    <div class="auth-card">
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/2331/2331942.png"
+        class="logo"
+      />
+      <h2>Iniciar Sesión</h2>
+      <form onsubmit="login(event)">
+        <input type="email" id="correo" placeholder="Correo" required />
+        <input
+          type="password"
+          id="contrasena"
+          placeholder="Contraseña"
+          required
+        />
+        <button type="submit">Ingresar</button>
+      </form>
+      <p>
+        <a href="registro.html">Crear cuenta</a>
+        <a href="recuperar.html">¿Olvidaste tu Contraseña?</a>
+      </p>
+    </div>
+    <script src="assets/js/auth.js"></script>
+  </body>
+</html>

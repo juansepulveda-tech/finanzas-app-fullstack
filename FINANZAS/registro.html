@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="auth-body">
+    <div class="auth-card">
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/2331/2331942.png"
+        class="logo"
+      />
+      <h2>Crear Cuenta</h2>
+      <form onsubmit="registro(event)">
+        <input type="text" id="nombre" placeholder="Nombre" required />
+        <input type="email" id="correo" placeholder="Correo" required />
+        <input
+          type="password"
+          id="contrasena"
+          placeholder="Contraseña"
+          required
+        />
+        <button type="submit">Registrarse</button>
+      </form>
+      <p class="link">
+        <a href="login.html">Volver al login</a>
+      </p>
+    </div>
+    <script src="assets/js/auth.js"></script>
+  </body>
+</html>

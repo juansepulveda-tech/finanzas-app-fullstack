@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gráficos</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <div class="header">
+        <h2>📊 Tus gráficos</h2>
+      </div>
+
+      <div class="content">
+        <div class="charts">
+          <!-- 🟢 GRÁFICO DONA -->
+          <div class="chart-box">
+            <h3>Resumen general</h3>
+            <canvas id="grafico"></canvas>
+          </div>
+
+          <!-- 🔴 GRÁFICO BARRAS -->
+          <div class="chart-box">
+            <h3>📅 Gastos por mes</h3>
+            <canvas id="graficoMes"></canvas>
+          </div>
+        </div>
+
+        <div class="recomendaciones">
+          <h3>💡 Recomendaciones</h3>
+          <p id="textoRecomendacion"></p>
+        </div>
+
+        <button onclick="window.location.href = 'inicio.html'">Volver</button>
+      </div>
+    </div>
+
+    <!-- IMPORTANTE -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="assets/js/graficos.js"></script>
+  </body>
+</html>
